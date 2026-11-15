@@ -3,6 +3,7 @@
   <img src="./images/lock.gif" height="30" style="vertical-align:middle;">
 </div>
 
+<br> 
 <div align="center">
-  <img src="./images/LOADING.pfp" width="300">
+  <img src="./images/LOADING.png" width="200">
 </div>
