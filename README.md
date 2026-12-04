@@ -1,9 +1,7 @@
 <div align="center">
-  <img src="./images/lock.gif" width="40">
+  <img src="./images/7c1533bea9a018d8e79a02e23608d180.gif" width="40">
 </div>
 
 <br>
 
-<div align="center">
-  <img src="./images/LOADING.png" width="300">
-</div>
+
